@@ -1,0 +1,1 @@
+[Palvelimeni osoite](http://nikohukkanen.me/linuxpalvelimet)
