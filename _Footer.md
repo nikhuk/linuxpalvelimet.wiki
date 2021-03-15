@@ -1,1 +1,1 @@
-[Palvelimeni osoite](http://nikohukkanen.me/linuxpalvelimet)
+[Palvelimeni osoite](http://nikohukkanen.me/linuxpalvelimet.html)
